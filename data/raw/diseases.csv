@@ -1,0 +1,31 @@
+id,icd_code,name,category
+1,I10,Essential hypertension,Cardiology
+2,I21,Acute myocardial infarction,Cardiology
+3,I50,Heart failure,Cardiology
+4,J02,Acute pharyngitis,Pediatrics
+5,H66,Otitis media,Pediatrics
+6,J06,Acute upper respiratory infection,Pediatrics
+7,E11,Type 2 diabetes mellitus,General Medicine
+8,J09,Influenza,General Medicine
+9,K21,Gastro-esophageal reflux disease,General Medicine
+10,M54,Dorsalgia (Back pain),Orthopedics
+11,M17,Osteoarthritis of knee,Orthopedics
+12,S82,Fracture of lower leg,Orthopedics
+13,G43,Migraine,Neurology
+14,G30,Alzheimer's disease,Neurology
+15,G40,Epilepsy,Neurology
+16,L20,Atopic dermatitis,Dermatology
+17,L70,Acne,Dermatology
+18,L40,Psoriasis,Dermatology
+19,C34,Malignant neoplasm of lung,Oncology
+20,C50,Malignant neoplasm of breast,Oncology
+21,C61,Malignant neoplasm of prostate,Oncology
+22,N80,Endometriosis,Gynecology
+23,N91,Amenorrhea,Gynecology
+24,O20,Hemorrhage in early pregnancy,Gynecology
+25,H52,Disorder of refraction,Ophthalmology
+26,H25,Senile cataract,Ophthalmology
+27,H40,Glaucoma,Ophthalmology
+28,F32,Depressive episode,Psychiatry
+29,F41,Generalized anxiety disorder,Psychiatry
+30,F90,ADHD,Psychiatry

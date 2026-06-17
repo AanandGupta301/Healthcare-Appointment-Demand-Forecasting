@@ -1,0 +1,11 @@
+date,department,predicted_patients,required_doctors,current_doctors,doctor_shortage_surplus,doctor_status,required_nurses,current_nurses,nurse_shortage_surplus,nurse_status
+2026-01-01,Cardiology,9.99,1,5,4,Overstaffed,2,10,8,Overstaffed
+2026-01-01,Dermatology,9.93,1,5,4,Overstaffed,2,10,8,Overstaffed
+2026-01-01,General Medicine,10.08,1,5,4,Overstaffed,3,10,7,Overstaffed
+2026-01-01,Gynecology,10.19,1,5,4,Overstaffed,3,10,7,Overstaffed
+2026-01-01,Neurology,9.71,1,5,4,Overstaffed,2,10,8,Overstaffed
+2026-01-01,Oncology,10.36,1,5,4,Overstaffed,3,10,7,Overstaffed
+2026-01-01,Ophthalmology,9.62,1,5,4,Overstaffed,2,10,8,Overstaffed
+2026-01-01,Orthopedics,10.03,1,5,4,Overstaffed,3,10,7,Overstaffed
+2026-01-01,Pediatrics,10.1,1,5,4,Overstaffed,3,10,7,Overstaffed
+2026-01-01,Psychiatry,9.98,1,5,4,Overstaffed,2,10,8,Overstaffed
